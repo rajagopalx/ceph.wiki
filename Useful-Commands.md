@@ -8,4 +8,10 @@
 
 **OSD Commands**
 
-ceph osd ls - To check OSD ID
+`ceph osd ls` - To check OSD ID
+
+`ceph osd stat` - To check an OSD map and state
+
+`ceph osd tree` - To check an OSD tree
+
+**Map Commands**
