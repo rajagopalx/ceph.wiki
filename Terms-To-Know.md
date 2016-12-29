@@ -46,3 +46,14 @@ Controlled Replication Under Scalable Hashing
 
 Data distribution mechanism of Ceph
 
+**PG**
+
+Placement Groups
+
+When a Ceph cluster receives requests for data storage, it splits into sections known
+as placement groups. A placement group is a logical collection of objects that are replicated on OSDs to provide
+reliability in a storage system.
+
+`50 to 100 placement groups per OSD is recommended.`
+
+PGP is the total number of placement groups for placement purposes. This should be equal to the total number of placement groups.
