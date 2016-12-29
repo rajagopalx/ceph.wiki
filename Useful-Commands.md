@@ -14,4 +14,23 @@
 
 `ceph osd tree` - To check an OSD tree
 
+`ceph osd dump` - To Check cluster's OSD map
+
+`ceph osd crush dump` - To Check cluster's CRUSH map
+
+**Monitor Commands**
+
+`ceph mon stat`
+
+`ceph mon_status`
+
+`ceph mon dump` - To Check cluster's monitor map
+
 **Map Commands**
+
+
+`ceph pg dump` - To Check cluster's pg  map
+
+
+
+`ceph mds dump` - To Check cluster's MDS map
