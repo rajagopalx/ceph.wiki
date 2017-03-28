@@ -10,11 +10,11 @@ Currently Below are the manual steps to be done after naanalstack deplolyment
 
 Other operations:
 
-`monmaptool --print monitor_map`
-`monmaptool –rm node2 monitor_map` - To Remove mon node
-`monmaptool –add node3  192.168.122.76:6789 monitor_map` - To add mon node
-`ceph-mon -i monitor_node –inject-monmap mon_map`
-
+`monmaptool --print monitor_map` <br/>
+`monmaptool –rm node2 monitor_map` - To Remove mon node <br/>
+`monmaptool –add node3  192.168.122.76:6789 monitor_map` - To add mon node <br/>
+`ceph-mon -i monitor_node –inject-monmap mon_map` <br/>
+ 
 
 **Change Replication size based on no of nodes:**
 
@@ -231,7 +231,7 @@ Set New CRUSH Map: `ceph osd setcrushmap -i naanal-crush-map`
 
 **Step 5 : Apply the Ruleset**
 
-`ceph osd pool set images crush_ruleset 2`
-`ceph osd pool set volumes crush_ruleset 2`
-`ceph osd pool set backups crush_ruleset 3`
+`ceph osd pool set images crush_ruleset 2` <br/>
+`ceph osd pool set volumes crush_ruleset 2` <br/>
+`ceph osd pool set backups crush_ruleset 3` <br/>
 
