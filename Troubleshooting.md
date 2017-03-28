@@ -14,4 +14,7 @@
 
       Follow "How to remove ceph from kolla guide" and restart node
 
+# 3. After Redeploy images, volumes not get created
+
+
 
